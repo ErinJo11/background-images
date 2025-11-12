@@ -1,0 +1,12 @@
+html{
+    background-color: antiquewhite;
+    background-image: url("..images/1-big-viburnum.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin-left: 0%;
+}
+body{
+    border: 6px red;
+}
